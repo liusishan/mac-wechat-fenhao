@@ -2,7 +2,9 @@
 
 原生 macOS 微信 4.x 独立沙盒分身工具，**完全免费、不限分身数量与修复次数**。
 
-![分号 macOS 实机主窗口截图](screenshots/fenhao-main.png)
+| 主窗口（多账号管理与外接盘标识） | 添加分身与外观定制 |
+| :---: | :---: |
+| ![分号 macOS 实机主窗口截图](screenshots/fenhao-main.png) | ![分号添加微信分身与外观定制截图](screenshots/fenhao-appearance.png) |
 
 官网与下载：**[https://fenhao.app/](https://fenhao.app/)**  
 更新日志：[https://fenhao.app/changelog/](https://fenhao.app/changelog/) · 使用指南：[https://fenhao.app/guides/](https://fenhao.app/guides/)
