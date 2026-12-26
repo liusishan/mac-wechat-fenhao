@@ -58,6 +58,11 @@
 - **系统要求**：macOS 14.0 及以上（Apple 芯片与 Intel 通用版）
 - **客户端要求**：本机已安装官方 Mac 微信 4.x（`/Applications/WeChat.app`）
 - **官方下载地址**：前往 **[fenhao.app](https://fenhao.app/)** 下载最新版通用安装包（页面提供 SHA-256 校验值）
+- **Homebrew 安装**（Tap：[liusishan/homebrew-tap](https://github.com/liusishan/homebrew-tap)）：
+
+  ```bash
+  brew install --cask liusishan/tap/fenhao
+  ```
 
 ## 常用指南
 
