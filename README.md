@@ -9,6 +9,11 @@
 官网与下载：**[https://fenhao.app/](https://fenhao.app/)**  
 更新日志：[https://fenhao.app/changelog/](https://fenhao.app/changelog/) · 使用指南：[https://fenhao.app/guides/](https://fenhao.app/guides/)
 
+```bash
+# Homebrew 一行安装（Apple 芯片与 Intel 通用版）
+brew install --cask liusishan/tap/fenhao
+```
+
 > 说明：本仓库用于发布说明、实现原理、常见问题与用户反馈（Issues）。分号为独立第三方 macOS 辅助工具，与腾讯公司及微信无隶属、合作或官方授权关系。
 
 ## 为什么做「分号」？
@@ -64,6 +69,8 @@
 
   ```bash
   brew install --cask liusishan/tap/fenhao
+  # 后续升级
+  brew upgrade --cask fenhao
   ```
 
 ## 常用指南
@@ -77,4 +84,4 @@
 
 ## 问题反馈
 
-遇到使用问题、兼容性报错或有功能建议，欢迎在本仓库提交 **Issue**，并附上你的 macOS 版本、Mac 微信版本与分号版本号。
+遇到使用问题、兼容性报错或有功能建议，欢迎在本仓库提交 **Issue**，或发送邮件至 **support@fenhao.app**，并附上你的 macOS 版本、Mac 微信版本与分号版本号。
